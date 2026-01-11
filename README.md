@@ -40,7 +40,7 @@
 
 - 💼 LinkedIn: https://www.linkedin.com/in/your-link  
 - 📧 Email: akashvishnu07c@gmail.com  
-- 🌍 Portfolio: https://your-portfolio-link.com
+
 
 ---
 
