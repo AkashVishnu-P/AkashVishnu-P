@@ -38,7 +38,7 @@
 
 ## 🌐 Connect With Me
 
-- 💼 LinkedIn: https://www.linkedin.com/in/your-link  
+- 💼 LinkedIn: https://www.linkedin.com/in/akashvishnu-p/
 - 📧 Email: akashvishnu07c@gmail.com  
 
 
