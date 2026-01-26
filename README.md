@@ -2,7 +2,7 @@
 
 🎓 First-year Computer Science student  
 🏫 VIT Chennai (CSE Core)  
-📊 Also pursuing ITM (Data Science)
+
 
 💡 Passionate about **Programming | Web Development | AI/ML | Cybersecurity**  
 ⚡ Always curious to explore new technologies and solve problems creatively  
