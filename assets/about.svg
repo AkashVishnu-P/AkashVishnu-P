@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="480" viewBox="0 0 1000 480" fill="none" role="img" aria-label="About me: Full-Stack Developer, B.Tech CSE at VIT Chennai (2025-29), Development Lead at Microsoft Innovations Club, SWE/Web Dev Intern at Punchbizz, hackathon winner, 500+ LeetCode">
+<title>About me: Full-Stack Developer, B.Tech CSE at VIT Chennai (2025-29), Development Lead at Microsoft Innovations Club, SWE/Web Dev Intern at Punchbizz, hackathon winner, 500+ LeetCode</title>
+<defs>
+<linearGradient id="shine" gradientUnits="userSpaceOnUse" x1="790" y1="0" x2="950" y2="0" spreadMethod="repeat"><stop offset="0" stop-color="#22D3EE"/><stop offset="0.33" stop-color="#A78BFA"/><stop offset="0.67" stop-color="#F472B6"/><stop offset="1" stop-color="#22D3EE"/><animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="160 0" dur="5s" repeatCount="indefinite"/></linearGradient>
+<linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22D3EE"/><stop offset=".5" stop-color="#8B5CF6"/><stop offset="1" stop-color="#F472B6"/><animateTransform attributeName="gradientTransform" type="rotate" from="0 .5 .5" to="360 .5 .5" dur="6s" repeatCount="indefinite"/></linearGradient>
+<radialGradient id="glowbg"><stop offset="0" stop-color="#8B5CF6" stop-opacity=".22"/><stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/></radialGradient>
+<clipPath id="card"><rect width="1000" height="480" rx="18"/></clipPath>
+<clipPath id="cmd"><rect x="59.2" y="74" height="24" width="134.4"><animate attributeName="width" dur="1.13s" fill="freeze" calcMode="discrete" keyTimes="0.00000;0.35841;0.40708;0.45575;0.50442;0.55310;0.60177;0.65044;0.69912;0.74779;0.79646;0.84513;0.89381;0.94248;0.99115" values="0;9.6;19.2;28.8;38.4;48;57.6;67.2;76.8;86.4;96;105.6;115.2;124.8;134.4"/></rect></clipPath>
+<filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<style>.sans{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Helvetica,Arial,sans-serif}.mono{font-family:'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}
+.up{animation:up .7s cubic-bezier(.2,.8,.2,1) both}
+@keyframes up{from{opacity:0;transform:translateY(10px)}}
+.fade{animation:fade .6s ease-out both}
+@keyframes fade{from{opacity:0}}
+text{font-family:'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace;font-size:16px}
+.ln{animation:ln .5s cubic-bezier(.2,.8,.2,1) both}
+@keyframes ln{from{opacity:0;transform:translateX(-12px)}}
+.blink{animation:blink 1s steps(1) infinite}@keyframes blink{50%{opacity:0}}
+.gut text{font-size:13px;fill:#484F58}
+</style>
+<g clip-path="url(#card)">
+<rect width="1000" height="480" fill="#0D1117"/>
+<circle cx="868" cy="250" r="210" fill="url(#glowbg)"/>
+<rect width="1000" height="44" fill="#161B22"/>
+<path d="M0 44.5H1000" stroke="#30363D"/>
+<circle cx="26" cy="22" r="6.5" fill="#FF5F57"/><circle cx="48" cy="22" r="6.5" fill="#FEBC2E"/><circle cx="70" cy="22" r="6.5" fill="#28C840"/>
+<text x="500" y="27" text-anchor="middle" style="font-size:13px" fill="#8B949E">akash@vit-chennai: ~/profile — zsh</text>
+<g class="gut"><text x="34" y="90" text-anchor="end">1</text><text x="34" y="118" text-anchor="end">2</text><text x="34" y="146" text-anchor="end">3</text><text x="34" y="174" text-anchor="end">4</text><text x="34" y="202" text-anchor="end">5</text><text x="34" y="230" text-anchor="end">6</text><text x="34" y="258" text-anchor="end">7</text><text x="34" y="286" text-anchor="end">8</text><text x="34" y="314" text-anchor="end">9</text><text x="34" y="342" text-anchor="end">10</text><text x="34" y="370" text-anchor="end">11</text><text x="34" y="398" text-anchor="end">12</text></g>
+<text x="40" y="90" fill="#34D399">$</text>
+<text x="59.2" y="90" clip-path="url(#cmd)" xml:space="preserve" textLength="134.4" lengthAdjust="spacingAndGlyphs"><tspan fill="#E6EDF3">cat </tspan><tspan fill="#22D3EE">~/about.ts</tspan></text>
+<g class="ln" style="animation-delay:1.2s"><text x="59.2" y="118" xml:space="preserve"><tspan fill="#C4B5FD">const </tspan><tspan fill="#22D3EE">akash</tspan><tspan fill="#8B949E"> = </tspan><tspan fill="#E6EDF3">{</tspan></text></g><g class="ln" style="animation-delay:1.4s"><text x="78.4" y="146" xml:space="preserve"><tspan fill="#93C5FD">role</tspan><tspan fill="#8B949E">:</tspan></text><text x="203.2" y="146" xml:space="preserve"><tspan fill="#86EFAC">&quot;Full-Stack Developer&quot;</tspan><tspan fill="#8B949E">,</tspan></text></g><g class="ln" style="animation-delay:1.6s"><text x="78.4" y="174" xml:space="preserve"><tspan fill="#93C5FD">studying</tspan><tspan fill="#8B949E">:</tspan></text><text x="203.2" y="174" xml:space="preserve"><tspan fill="#86EFAC">&quot;B.Tech CSE @ VIT Chennai (2025-29)&quot;</tspan><tspan fill="#8B949E">,</tspan></text></g><g class="ln" style="animation-delay:1.8s"><text x="78.4" y="202" xml:space="preserve"><tspan fill="#93C5FD">leading</tspan><tspan fill="#8B949E">:</tspan></text><text x="203.2" y="202" xml:space="preserve"><tspan fill="#86EFAC">&quot;Development Lead @ Microsoft Innovations Club&quot;</tspan><tspan fill="#8B949E">,</tspan></text></g><g class="ln" style="animation-delay:2s"><text x="78.4" y="230" xml:space="preserve"><tspan fill="#93C5FD">experience</tspan><tspan fill="#8B949E">:</tspan></text><text x="203.2" y="230" xml:space="preserve"><tspan fill="#86EFAC">&quot;SWE / Web Dev Intern @ Punchbizz&quot;</tspan><tspan fill="#8B949E">,</tspan></text></g><g class="ln" style="animation-delay:2.2s"><text x="78.4" y="258" xml:space="preserve"><tspan fill="#93C5FD">stack</tspan><tspan fill="#8B949E">:</tspan></text><text x="203.2" y="258" xml:space="preserve"><tspan fill="#E6EDF3">[</tspan><tspan fill="#86EFAC">&quot;React&quot;</tspan><tspan fill="#8B949E">, </tspan><tspan fill="#86EFAC">&quot;Next.js&quot;</tspan><tspan fill="#8B949E">, </tspan><tspan fill="#86EFAC">&quot;Node.js&quot;</tspan><tspan fill="#8B949E">, </tspan><tspan fill="#86EFAC">&quot;Spring Boot&quot;</tspan><tspan fill="#8B949E">, </tspan><tspan fill="#86EFAC">&quot;MySQL&quot;</tspan><tspan fill="#E6EDF3">]</tspan><tspan fill="#8B949E">,</tspan></text></g><g class="ln" style="animation-delay:2.4s"><text x="78.4" y="286" xml:space="preserve"><tspan fill="#93C5FD">wins</tspan><tspan fill="#8B949E">:</tspan></text><text x="203.2" y="286" xml:space="preserve"><tspan fill="#E6EDF3">[</tspan><tspan fill="#86EFAC">&quot;Hackathon Winner&quot;</tspan><tspan fill="#8B949E">, </tspan><tspan fill="#86EFAC">&quot;500+ LeetCode&quot;</tspan><tspan fill="#E6EDF3">]</tspan><tspan fill="#8B949E">,</tspan></text></g><g class="ln" style="animation-delay:2.6s"><text x="78.4" y="314" xml:space="preserve"><tspan fill="#93C5FD">exploring</tspan><tspan fill="#8B949E">:</tspan></text><text x="203.2" y="314" xml:space="preserve"><tspan fill="#E6EDF3">[</tspan><tspan fill="#86EFAC">&quot;AI/ML&quot;</tspan><tspan fill="#8B949E">, </tspan><tspan fill="#86EFAC">&quot;Cybersecurity&quot;</tspan><tspan fill="#E6EDF3">]</tspan><tspan fill="#8B949E">,</tspan></text></g><g class="ln" style="animation-delay:2.8s"><text x="78.4" y="342" xml:space="preserve"><tspan fill="#93C5FD">openTo</tspan><tspan fill="#8B949E">:</tspan></text><text x="203.2" y="342" xml:space="preserve"><tspan fill="#86EFAC">&quot;Remote internships &amp; open-source collabs&quot;</tspan><tspan fill="#8B949E">,</tspan></text></g><g class="ln" style="animation-delay:3s"><text x="59.2" y="370" xml:space="preserve"><tspan fill="#E6EDF3">}</tspan><tspan fill="#8B949E">;</tspan></text></g>
+<g class="ln" style="animation-delay:3.2s"><text x="40" y="398" fill="#34D399">$</text><rect class="blink" x="59.2" y="384" width="9.6" height="19" fill="#22D3EE"/></g>
+
+<g>
+<circle cx="868" cy="250" r="104" stroke="url(#edge)" stroke-opacity=".6" stroke-width="1.5" stroke-dasharray="3 9" stroke-linecap="round"><animateTransform attributeName="transform" type="rotate" from="0 868 250" to="360 868 250" dur="40s" repeatCount="indefinite"/></circle>
+<g><animateTransform attributeName="transform" type="rotate" from="0 868 250" to="-360 868 250" dur="12s" repeatCount="indefinite"/><circle cx="972" cy="250" r="5" fill="#22D3EE" filter="url(#glow)"/><circle cx="764" cy="250" r="3" fill="#F472B6"/></g>
+<polygon points="868,176 932.09,213 932.09,287 868,324 803.91,287 803.91,213" fill="#0B0F17" stroke="url(#edge)" stroke-width="2.5"/>
+<text x="868" y="266" text-anchor="middle" class="sans" style="font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Helvetica,Arial,sans-serif;font-size:46px;font-weight:800;letter-spacing:1px" fill="url(#shine)">AV</text>
+<text x="868" y="382" text-anchor="middle" style="font-size:12px;letter-spacing:3px" fill="#6E7681">BUILD · BREAK · SHIP</text>
+</g>
+
+<rect y="446" width="1000" height="34" fill="#161B22"/>
+<path d="M0 445.5H1000" stroke="#30363D"/>
+<rect x="0" y="446" width="86" height="34" fill="#A78BFA"/>
+<text x="43" y="467.5" text-anchor="middle" style="font-size:12px;font-weight:700;letter-spacing:1px" fill="#0D1117">NORMAL</text>
+<text x="104" y="467.5" style="font-size:12px" fill="#8B949E"><tspan fill="#34D399">●</tspan> main  ·  about.ts</text>
+<text x="980" y="467.5" text-anchor="end" style="font-size:12px" fill="#8B949E" xml:space="preserve">TypeScript   UTF-8   Ln 12, Col 3</text>
+</g>
+<rect x=".75" y=".75" width="998.5" height="478.5" rx="17.5" stroke="#30363D" stroke-width="1.5"/>
+</svg>

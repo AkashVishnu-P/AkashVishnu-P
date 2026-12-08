@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="262" viewBox="0 0 480 262" fill="none" role="img" aria-label="MovieMoody: Dynamic movie discovery platform: REST API data fetching, smooth navigation and a polished, responsive UI, owned end to end. Built with React, Node.js, REST API, Tailwind.">
+<title>MovieMoody: Dynamic movie discovery platform: REST API data fetching, smooth navigation and a polished, responsive UI, owned end to end. Built with React, Node.js, REST API, Tailwind.</title>
+<defs>
+<linearGradient id="bd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FBBF24"/><stop offset=".45" stop-color="#FBBF24" stop-opacity=".05"/><stop offset=".55" stop-color="#F97316" stop-opacity=".05"/><stop offset="1" stop-color="#F97316"/><animateTransform attributeName="gradientTransform" type="rotate" from="0 .5 .5" to="360 .5 .5" dur="8s" repeatCount="indefinite"/></linearGradient>
+<radialGradient id="glo" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(40 30) scale(320 220)"><stop offset="0" stop-color="#FBBF24" stop-opacity=".2"/><stop offset="1" stop-color="#FBBF24" stop-opacity="0"/></radialGradient>
+<linearGradient id="sh" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".07"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<linearGradient id="tg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#E6EDF3"/><stop offset="1" stop-color="#FBBF24"/></linearGradient>
+<clipPath id="card"><rect width="480" height="262" rx="18"/></clipPath>
+</defs>
+<style>.sans{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Helvetica,Arial,sans-serif}.mono{font-family:'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}
+.up{animation:up .7s cubic-bezier(.2,.8,.2,1) both}
+@keyframes up{from{opacity:0;transform:translateY(10px)}}
+.fade{animation:fade .6s ease-out both}
+@keyframes fade{from{opacity:0}}</style>
+<g clip-path="url(#card)">
+<rect width="480" height="262" fill="#0D1117"/>
+<rect width="480" height="262" fill="url(#glo)"/>
+<text x="462" y="248" text-anchor="end" class="sans" font-size="150" font-weight="900" fill="#FBBF24" fill-opacity=".05">03</text>
+<rect x="-300" y="-40" width="140" height="342" fill="url(#sh)" transform="skewX(-18)"><animate attributeName="x" values="-300;700;700" keyTimes="0;.4;1" dur="7s" begin="1.8s" repeatCount="indefinite"/></rect>
+</g>
+<rect x="1" y="1" width="478" height="260" rx="17" stroke="url(#bd)" stroke-width="2"/>
+
+<text x="28" y="47" class="mono fade" font-size="12" letter-spacing="2" fill="#8B949E"><tspan fill="#FBBF24" font-weight="700">03</tspan>  /  WEB APP</text>
+<g class="fade" style="animation-delay:.3s">
+<rect x="349.2" y="28" width="104.8" height="26" rx="13" fill="#34D399" fill-opacity=".1" stroke="#34D399" stroke-opacity=".4"/>
+<circle cx="364.2" cy="41" r="4" fill="#34D399"/>
+<circle cx="364.2" cy="41" r="4" stroke="#34D399" stroke-width="1.5"><animate attributeName="r" values="4;10" dur="1.6s" repeatCount="indefinite"/><animate attributeName="opacity" values=".9;0" dur="1.6s" repeatCount="indefinite"/></circle>
+<text x="375.2" y="45.5" class="mono" font-size="12" font-weight="700" letter-spacing=".5" fill="#34D399" textLength="64.8">LIVE DEMO</text>
+</g>
+<text x="28" y="104" class="sans up" font-size="28" font-weight="800" fill="url(#tg)" style="animation-delay:.15s">MovieMoody</text>
+<g class="sans fade" font-size="14.5" fill="#9BA6B2" style="animation-delay:.35s">
+<text x="28" y="140">Dynamic movie discovery platform: REST API</text>
+<text x="28" y="162">data fetching, smooth navigation and a</text>
+<text x="28" y="184">polished, responsive UI, owned end to end.</text>
+</g>
+<g class="up" style="animation-delay:0.5s"><rect x="28" y="206" width="58" height="28" rx="14" fill="#FBBF24" fill-opacity=".1" stroke="#FBBF24" stroke-opacity=".35"/><text x="39" y="224.5" class="mono" font-size="12" fill="#FBBF24" textLength="36">React</text></g><g class="up" style="animation-delay:0.6s"><rect x="94" y="206" width="72.4" height="28" rx="14" fill="#FBBF24" fill-opacity=".1" stroke="#FBBF24" stroke-opacity=".35"/><text x="105" y="224.5" class="mono" font-size="12" fill="#FBBF24" textLength="50.4">Node.js</text></g><g class="up" style="animation-delay:0.7s"><rect x="174.4" y="206" width="79.6" height="28" rx="14" fill="#FBBF24" fill-opacity=".1" stroke="#FBBF24" stroke-opacity=".35"/><text x="185.4" y="224.5" class="mono" font-size="12" fill="#FBBF24" textLength="57.6">REST API</text></g><g class="up" style="animation-delay:0.8s"><rect x="262" y="206" width="79.6" height="28" rx="14" fill="#FBBF24" fill-opacity=".1" stroke="#FBBF24" stroke-opacity=".35"/><text x="273" y="224.5" class="mono" font-size="12" fill="#FBBF24" textLength="57.6">Tailwind</text></g>
+<g transform="translate(434 220)"><circle r="17" stroke="#FBBF24" stroke-opacity=".45" fill="#FBBF24" fill-opacity=".08"><animate attributeName="stroke-opacity" values=".45;.9;.45" dur="2.4s" repeatCount="indefinite"/></circle><path d="M-5 5 5-5M-3.5-5H5V3.5" stroke="#FBBF24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+</svg>

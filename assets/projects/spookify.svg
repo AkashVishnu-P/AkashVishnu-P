@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="262" viewBox="0 0 480 262" fill="none" role="img" aria-label="Spookify: A spooky, Game-of-Thrones-flavoured spin on a music streaming app: the build that won the Code Citadel hackathon with my team. Built with HTML, CSS, JavaScript, TypeScript.">
+<title>Spookify: A spooky, Game-of-Thrones-flavoured spin on a music streaming app: the build that won the Code Citadel hackathon with my team. Built with HTML, CSS, JavaScript, TypeScript.</title>
+<defs>
+<linearGradient id="bd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FB923C"/><stop offset=".45" stop-color="#FB923C" stop-opacity=".05"/><stop offset=".55" stop-color="#A855F7" stop-opacity=".05"/><stop offset="1" stop-color="#A855F7"/><animateTransform attributeName="gradientTransform" type="rotate" from="0 .5 .5" to="360 .5 .5" dur="11s" repeatCount="indefinite"/></linearGradient>
+<radialGradient id="glo" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(40 30) scale(320 220)"><stop offset="0" stop-color="#FB923C" stop-opacity=".2"/><stop offset="1" stop-color="#FB923C" stop-opacity="0"/></radialGradient>
+<linearGradient id="sh" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".07"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<linearGradient id="tg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#E6EDF3"/><stop offset="1" stop-color="#FB923C"/></linearGradient>
+<clipPath id="card"><rect width="480" height="262" rx="18"/></clipPath>
+</defs>
+<style>.sans{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Helvetica,Arial,sans-serif}.mono{font-family:'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}
+.up{animation:up .7s cubic-bezier(.2,.8,.2,1) both}
+@keyframes up{from{opacity:0;transform:translateY(10px)}}
+.fade{animation:fade .6s ease-out both}
+@keyframes fade{from{opacity:0}}</style>
+<g clip-path="url(#card)">
+<rect width="480" height="262" fill="#0D1117"/>
+<rect width="480" height="262" fill="url(#glo)"/>
+<text x="462" y="248" text-anchor="end" class="sans" font-size="150" font-weight="900" fill="#FB923C" fill-opacity=".05">06</text>
+<rect x="-300" y="-40" width="140" height="342" fill="url(#sh)" transform="skewX(-18)"><animate attributeName="x" values="-300;700;700" keyTimes="0;.4;1" dur="7s" begin="4.5s" repeatCount="indefinite"/></rect>
+</g>
+<rect x="1" y="1" width="478" height="260" rx="17" stroke="url(#bd)" stroke-width="2"/>
+
+<text x="28" y="47" class="mono fade" font-size="12" letter-spacing="2" fill="#8B949E"><tspan fill="#FB923C" font-weight="700">06</tspan>  /  HACKATHON BUILD</text>
+<g class="fade" style="animation-delay:.3s">
+<rect x="370.8" y="28" width="83.2" height="26" rx="13" fill="#FBBF24" fill-opacity=".1" stroke="#FBBF24" stroke-opacity=".4"/>
+<circle cx="385.8" cy="41" r="4" fill="#FBBF24"/>
+<circle cx="385.8" cy="41" r="4" stroke="#FBBF24" stroke-width="1.5"><animate attributeName="r" values="4;10" dur="1.6s" repeatCount="indefinite"/><animate attributeName="opacity" values=".9;0" dur="1.6s" repeatCount="indefinite"/></circle>
+<text x="396.8" y="45.5" class="mono" font-size="12" font-weight="700" letter-spacing=".5" fill="#FBBF24" textLength="43.2">WINNER</text>
+</g>
+<text x="28" y="104" class="sans up" font-size="28" font-weight="800" fill="url(#tg)" style="animation-delay:.15s">Spookify</text>
+<g class="sans fade" font-size="14.5" fill="#9BA6B2" style="animation-delay:.35s">
+<text x="28" y="140">A spooky, Game-of-Thrones-flavoured spin on a</text>
+<text x="28" y="162">music streaming app: the build that won the</text>
+<text x="28" y="184">Code Citadel hackathon with my team.</text>
+</g>
+<g class="up" style="animation-delay:0.5s"><rect x="28" y="206" width="50.8" height="28" rx="14" fill="#FB923C" fill-opacity=".1" stroke="#FB923C" stroke-opacity=".35"/><text x="39" y="224.5" class="mono" font-size="12" fill="#FB923C" textLength="28.8">HTML</text></g><g class="up" style="animation-delay:0.6s"><rect x="86.8" y="206" width="43.6" height="28" rx="14" fill="#FB923C" fill-opacity=".1" stroke="#FB923C" stroke-opacity=".35"/><text x="97.8" y="224.5" class="mono" font-size="12" fill="#FB923C" textLength="21.6">CSS</text></g><g class="up" style="animation-delay:0.7s"><rect x="138.4" y="206" width="94" height="28" rx="14" fill="#FB923C" fill-opacity=".1" stroke="#FB923C" stroke-opacity=".35"/><text x="149.4" y="224.5" class="mono" font-size="12" fill="#FB923C" textLength="72">JavaScript</text></g><g class="up" style="animation-delay:0.8s"><rect x="240.4" y="206" width="94" height="28" rx="14" fill="#FB923C" fill-opacity=".1" stroke="#FB923C" stroke-opacity=".35"/><text x="251.4" y="224.5" class="mono" font-size="12" fill="#FB923C" textLength="72">TypeScript</text></g>
+<g transform="translate(434 220)"><circle r="17" stroke="#FB923C" stroke-opacity=".45" fill="#FB923C" fill-opacity=".08"><animate attributeName="stroke-opacity" values=".45;.9;.45" dur="2.4s" repeatCount="indefinite"/></circle><path d="M-5 5 5-5M-3.5-5H5V3.5" stroke="#FB923C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="230" viewBox="0 0 1000 230" fill="none" role="img" aria-label="Thanks for stopping by! Let's build something awesome together.">
+<title>Thanks for stopping by! Let's build something awesome together.</title>
+<defs>
+<linearGradient id="w1" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0891B2"/><stop offset=".5" stop-color="#7C3AED"/><stop offset="1" stop-color="#DB2777"/></linearGradient>
+<linearGradient id="w2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#DB2777"/><stop offset=".5" stop-color="#7C3AED"/><stop offset="1" stop-color="#0891B2"/></linearGradient>
+</defs>
+<clipPath id="round"><rect width="1000" height="230" rx="18"/></clipPath>
+<style>.sans{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Helvetica,Arial,sans-serif}.mono{font-family:'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}
+.up{animation:up .7s cubic-bezier(.2,.8,.2,1) both}
+@keyframes up{from{opacity:0;transform:translateY(10px)}}
+.fade{animation:fade .6s ease-out both}
+@keyframes fade{from{opacity:0}}</style>
+<g clip-path="url(#round)">
+<path d="M0 96 Q125 74 250 96 T500 96 Q625 74 750 96 T1000 96 Q1125 74 1250 96 T1500 96 Q1625 74 1750 96 T2000 96 Q2125 74 2250 96 T2500 96 V230 H0Z" fill="url(#w2)" fill-opacity="0.35"><animateTransform attributeName="transform" type="translate" from="-500 0" to="0 0" dur="11s" repeatCount="indefinite"/></path>
+<path d="M0 112 Q100 94 200 112 T400 112 Q500 94 600 112 T800 112 Q900 94 1000 112 T1200 112 Q1300 94 1400 112 T1600 112 Q1700 94 1800 112 T2000 112 Q2100 94 2200 112 T2400 112 V230 H0Z" fill="url(#w1)" fill-opacity="0.55"><animateTransform attributeName="transform" type="translate" from="0 0" to="-400 0" dur="8s" repeatCount="indefinite"/></path>
+<path d="M0 132 Q83.333325 118 166.66665 132 T333.3333 132 Q416.666625 118 499.99995 132 T666.6666 132 Q749.9999250000001 118 833.33325 132 T999.9999 132 Q1083.333225 118 1166.66655 132 T1333.3332 132 Q1416.666525 118 1499.9998500000002 132 T1666.6665 132 Q1749.999825 118 1833.33315 132 T1999.9998 132 Q2083.333125 118 2166.66645 132 T2333.3331 132 Q2416.666425 118 2499.99975 132 T2666.6664 132 V230 H0Z" fill="url(#w1)" fill-opacity="1"><animateTransform attributeName="transform" type="translate" from="-333.3333 0" to="0 0" dur="6s" repeatCount="indefinite"/></path>
+</g>
+<text x="500" y="186" text-anchor="middle" class="sans up" font-size="26" font-weight="800" fill="#fff">Thanks for stopping by!</text>
+<text x="500" y="212" text-anchor="middle" class="mono up" font-size="13.5" fill="#fff" fill-opacity=".85" style="animation-delay:.2s">// let's build something awesome together</text>
+</svg>

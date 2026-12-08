@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="236" viewBox="0 0 1000 236" fill="none" role="img" aria-label="Journey: 2025 joined VIT Chennai (B.Tech CSE); Nov 2025 SWE/Web Dev Intern at Punchbizz; Jan 2026 Development Lead at Microsoft Innovations Club; Code Citadel hackathon winner; now 500+ LeetCode solved and open to remote internships">
+<title>Journey: 2025 joined VIT Chennai (B.Tech CSE); Nov 2025 SWE/Web Dev Intern at Punchbizz; Jan 2026 Development Lead at Microsoft Innovations Club; Code Citadel hackathon winner; now 500+ LeetCode solved and open to remote internships</title>
+<defs>
+<linearGradient id="ln" gradientUnits="userSpaceOnUse" x1="60" y1="0" x2="940" y2="0"><stop offset="0" stop-color="#22D3EE"/><stop offset=".5" stop-color="#A78BFA"/><stop offset="1" stop-color="#34D399"/></linearGradient>
+<radialGradient id="cm"><stop offset="0" stop-color="#fff"/><stop offset=".3" stop-color="#22D3EE" stop-opacity=".8"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/></radialGradient>
+<clipPath id="card"><rect width="1000" height="236" rx="18"/></clipPath>
+</defs>
+<style>.sans{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Helvetica,Arial,sans-serif}.mono{font-family:'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}
+.up{animation:up .7s cubic-bezier(.2,.8,.2,1) both}
+@keyframes up{from{opacity:0;transform:translateY(10px)}}
+.fade{animation:fade .6s ease-out both}
+@keyframes fade{from{opacity:0}}
+.draw{stroke-dasharray:1;animation:draw 2.2s cubic-bezier(.6,0,.3,1) .2s both}
+@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+.pop{transform-box:fill-box;transform-origin:center;animation:pop .6s cubic-bezier(.3,1.7,.5,1) both}
+@keyframes pop{from{transform:scale(0)}}
+</style>
+<g clip-path="url(#card)"><rect width="1000" height="236" fill="#0D1117"/>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#fff" fill-opacity=".05"/></pattern>
+<rect width="1000" height="236" fill="url(#dots)"/></g>
+<rect x=".75" y=".75" width="998.5" height="234.5" rx="17.5" stroke="#30363D" stroke-width="1.5"/>
+<text x="28" y="38" class="mono" font-size="13" fill="#8B949E"><tspan fill="#34D399">$</tspan> git log --oneline --reverse</text>
+<path d="M60 124H940" stroke="#30363D" stroke-width="3" stroke-linecap="round"/>
+<path class="draw" d="M60 124H940" pathLength="1" stroke="url(#ln)" stroke-width="3" stroke-linecap="round"/>
+<circle cy="124" r="14" fill="url(#cm)"><animate attributeName="cx" values="60;940" dur="5s" begin="2.4s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.1;.9;1" dur="5s" begin="2.4s" repeatCount="indefinite"/></circle>
+<g>
+<circle cx="110" cy="124" r="8" stroke="#22D3EE" stroke-width="2"><animate attributeName="r" values="8;22" dur="2.6s" begin="0s" repeatCount="indefinite"/><animate attributeName="opacity" values=".8;0" dur="2.6s" begin="0s" repeatCount="indefinite"/></circle>
+<g class="pop" style="animation-delay:0.5s"><circle cx="110" cy="124" r="9" fill="#0D1117" stroke="#22D3EE" stroke-width="3"/><circle cx="110" cy="124" r="3.5" fill="#22D3EE"/></g>
+<text x="110" y="94" text-anchor="middle" class="mono up" font-size="12" font-weight="700" letter-spacing="2" fill="#22D3EE" style="animation-delay:0.5s">2025</text>
+<text x="110" y="170" text-anchor="middle" class="sans up" font-size="16" font-weight="700" fill="#E6EDF3" style="animation-delay:0.6s">Joined VIT Chennai</text>
+<text x="110" y="192" text-anchor="middle" class="sans up" font-size="13" fill="#8B949E" style="animation-delay:0.7s">B.Tech, Computer Science</text>
+</g>
+<g>
+<circle cx="305" cy="124" r="8" stroke="#60A5FA" stroke-width="2"><animate attributeName="r" values="8;22" dur="2.6s" begin="0.5s" repeatCount="indefinite"/><animate attributeName="opacity" values=".8;0" dur="2.6s" begin="0.5s" repeatCount="indefinite"/></circle>
+<g class="pop" style="animation-delay:0.85s"><circle cx="305" cy="124" r="9" fill="#0D1117" stroke="#60A5FA" stroke-width="3"/><circle cx="305" cy="124" r="3.5" fill="#60A5FA"/></g>
+<text x="305" y="94" text-anchor="middle" class="mono up" font-size="12" font-weight="700" letter-spacing="2" fill="#60A5FA" style="animation-delay:0.85s">NOV 2025</text>
+<text x="305" y="170" text-anchor="middle" class="sans up" font-size="16" font-weight="700" fill="#E6EDF3" style="animation-delay:0.95s">SWE / Web Dev Intern</text>
+<text x="305" y="192" text-anchor="middle" class="sans up" font-size="13" fill="#8B949E" style="animation-delay:1.05s">Punchbizz · remote</text>
+</g>
+<g>
+<circle cx="500" cy="124" r="8" stroke="#A78BFA" stroke-width="2"><animate attributeName="r" values="8;22" dur="2.6s" begin="1s" repeatCount="indefinite"/><animate attributeName="opacity" values=".8;0" dur="2.6s" begin="1s" repeatCount="indefinite"/></circle>
+<g class="pop" style="animation-delay:1.2s"><circle cx="500" cy="124" r="9" fill="#0D1117" stroke="#A78BFA" stroke-width="3"/><circle cx="500" cy="124" r="3.5" fill="#A78BFA"/></g>
+<text x="500" y="94" text-anchor="middle" class="mono up" font-size="12" font-weight="700" letter-spacing="2" fill="#A78BFA" style="animation-delay:1.2s">JAN 2026</text>
+<text x="500" y="170" text-anchor="middle" class="sans up" font-size="16" font-weight="700" fill="#E6EDF3" style="animation-delay:1.3s">Development Lead</text>
+<text x="500" y="192" text-anchor="middle" class="sans up" font-size="13" fill="#8B949E" style="animation-delay:1.4s">Microsoft Innovations Club</text>
+</g>
+<g>
+<circle cx="695" cy="124" r="8" stroke="#F472B6" stroke-width="2"><animate attributeName="r" values="8;22" dur="2.6s" begin="1.5s" repeatCount="indefinite"/><animate attributeName="opacity" values=".8;0" dur="2.6s" begin="1.5s" repeatCount="indefinite"/></circle>
+<g class="pop" style="animation-delay:1.55s"><circle cx="695" cy="124" r="9" fill="#0D1117" stroke="#F472B6" stroke-width="3"/><circle cx="695" cy="124" r="3.5" fill="#F472B6"/></g>
+<text x="695" y="94" text-anchor="middle" class="mono up" font-size="12" font-weight="700" letter-spacing="2" fill="#F472B6" style="animation-delay:1.55s">HACKATHON</text>
+<text x="695" y="170" text-anchor="middle" class="sans up" font-size="16" font-weight="700" fill="#E6EDF3" style="animation-delay:1.65s">Code Citadel winner</text>
+<text x="695" y="192" text-anchor="middle" class="sans up" font-size="13" fill="#8B949E" style="animation-delay:1.75s">with Spookify</text>
+</g>
+<g>
+<circle cx="890" cy="124" r="8" stroke="#34D399" stroke-width="2"><animate attributeName="r" values="8;22" dur="2.6s" begin="2s" repeatCount="indefinite"/><animate attributeName="opacity" values=".8;0" dur="2.6s" begin="2s" repeatCount="indefinite"/></circle>
+<g class="pop" style="animation-delay:1.9s"><circle cx="890" cy="124" r="9" fill="#0D1117" stroke="#34D399" stroke-width="3"/><circle cx="890" cy="124" r="3.5" fill="#34D399"/></g>
+<text x="890" y="94" text-anchor="middle" class="mono up" font-size="12" font-weight="700" letter-spacing="2" fill="#34D399" style="animation-delay:1.9s">NOW</text>
+<text x="890" y="170" text-anchor="middle" class="sans up" font-size="16" font-weight="700" fill="#E6EDF3" style="animation-delay:2s">500+ LeetCode solved</text>
+<text x="890" y="192" text-anchor="middle" class="sans up" font-size="13" fill="#8B949E" style="animation-delay:2.1s">open to remote internships</text>
+</g>
+</svg>
