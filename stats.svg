@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="330" viewBox="0 0 1000 330" fill="none" role="img" aria-label="GitHub stats for AkashVishnu-P: 329 contributions, 57 commits, 6 pull requests, 10 public repos, current streak 5 days, longest streak 12 days">
+<title>GitHub Pulse: 329 contributions, 57 commits, 10 public repos</title>
+<defs>
+<linearGradient id="sp" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22D3EE"/><stop offset=".5" stop-color="#A78BFA"/><stop offset="1" stop-color="#F472B6"/></linearGradient>
+<linearGradient id="ar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#A78BFA" stop-opacity=".35"/><stop offset="1" stop-color="#A78BFA" stop-opacity="0"/></linearGradient>
+<radialGradient id="gl" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(980 0) scale(420 300)"><stop offset="0" stop-color="#8B5CF6" stop-opacity=".18"/><stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/></radialGradient>
+<clipPath id="card"><rect width="1000" height="330" rx="18"/></clipPath>
+<clipPath id="bar"><rect x="600" y="92" height="12" rx="6" width="372"><animate attributeName="width" values="0;372" dur="1.4s" begin=".4s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines=".2 .8 .2 1"/></rect></clipPath>
+<clipPath id="t0"><rect x="28" y="102" width="172" height="46"/></clipPath><clipPath id="t1"><rect x="212" y="102" width="172" height="46"/></clipPath><clipPath id="t2"><rect x="396" y="102" width="172" height="46"/></clipPath><clipPath id="t3"><rect x="28" y="230" width="172" height="46"/></clipPath><clipPath id="t4"><rect x="212" y="230" width="172" height="46"/></clipPath><clipPath id="t5"><rect x="396" y="230" width="172" height="46"/></clipPath>
+</defs>
+<style>
+.sans{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Helvetica,Arial,sans-serif}.mono{font-family:'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}
+.up{animation:up .6s cubic-bezier(.2,.8,.2,1) both}@keyframes up{from{opacity:0;transform:translateY(8px)}}
+.roll{animation:roll .8s cubic-bezier(.2,.8,.2,1) both}@keyframes roll{from{transform:translateY(46px)}}
+.draw{stroke-dasharray:1;animation:draw 2s ease-out .6s both}@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+.area{animation:fade 1s ease-out 1.6s both}@keyframes fade{from{opacity:0}}
+</style>
+<g clip-path="url(#card)"><rect width="1000" height="330" fill="#0D1117"/><rect width="1000" height="330" fill="url(#gl)"/></g>
+<rect x=".75" y=".75" width="998.5" height="328.5" rx="17.5" stroke="#30363D" stroke-width="1.5"/>
+<circle cx="34" cy="33" r="4.5" fill="#34D399"/>
+<circle cx="34" cy="33" r="4.5" stroke="#34D399" stroke-width="1.5"><animate attributeName="r" values="4.5;11" dur="1.8s" repeatCount="indefinite"/><animate attributeName="opacity" values=".9;0" dur="1.8s" repeatCount="indefinite"/></circle>
+<text x="48" y="37.5" class="mono" font-size="13" fill="#8B949E"><tspan fill="#E6EDF3">~/github-pulse</tspan>  ·  @AkashVishnu-P</text>
+<text x="972" y="37.5" text-anchor="end" class="mono" font-size="11.5" fill="#6E7681">synced 12 Dec 2026</text>
+<g class="up" style="animation-delay:0.2s">
+<rect x="28" y="62" width="172" height="116" rx="14" fill="#161B22" stroke="#30363D"/>
+<rect x="28" y="82" width="3" height="28" rx="1.5" fill="#22D3EE"/>
+<text x="46" y="92" class="mono" font-size="10.5" letter-spacing="1.5" fill="#8B949E">CONTRIBUTIONS</text>
+<g clip-path="url(#t0)"><text class="roll sans" style="animation-delay:0.45s" x="46" y="140" font-size="36" font-weight="800" fill="#22D3EE">329</text></g>
+<text x="46" y="162" class="mono" font-size="11" fill="#6E7681">since Oct 2025</text>
+</g>
+<g class="up" style="animation-delay:0.32s">
+<rect x="212" y="62" width="172" height="116" rx="14" fill="#161B22" stroke="#30363D"/>
+<rect x="212" y="82" width="3" height="28" rx="1.5" fill="#A78BFA"/>
+<text x="230" y="92" class="mono" font-size="10.5" letter-spacing="1.5" fill="#8B949E">COMMITS</text>
+<g clip-path="url(#t1)"><text class="roll sans" style="animation-delay:0.57s" x="230" y="140" font-size="36" font-weight="800" fill="#A78BFA">57</text></g>
+<text x="230" y="162" class="mono" font-size="11" fill="#6E7681">all time</text>
+</g>
+<g class="up" style="animation-delay:0.44s">
+<rect x="396" y="62" width="172" height="116" rx="14" fill="#161B22" stroke="#30363D"/>
+<rect x="396" y="82" width="3" height="28" rx="1.5" fill="#F472B6"/>
+<text x="414" y="92" class="mono" font-size="10.5" letter-spacing="1.5" fill="#8B949E">PULL REQUESTS</text>
+<g clip-path="url(#t2)"><text class="roll sans" style="animation-delay:0.69s" x="414" y="140" font-size="36" font-weight="800" fill="#F472B6">6</text></g>
+<text x="414" y="162" class="mono" font-size="11" fill="#6E7681">opened</text>
+</g>
+<g class="up" style="animation-delay:0.56s">
+<rect x="28" y="190" width="172" height="116" rx="14" fill="#161B22" stroke="#30363D"/>
+<rect x="28" y="210" width="3" height="28" rx="1.5" fill="#34D399"/>
+<text x="46" y="220" class="mono" font-size="10.5" letter-spacing="1.5" fill="#8B949E">PUBLIC REPOS</text>
+<g clip-path="url(#t3)"><text class="roll sans" style="animation-delay:0.81s" x="46" y="268" font-size="36" font-weight="800" fill="#34D399">10</text></g>
+<text x="46" y="290" class="mono" font-size="11" fill="#6E7681">original work</text>
+</g>
+<g class="up" style="animation-delay:0.68s">
+<rect x="212" y="190" width="172" height="116" rx="14" fill="#161B22" stroke="#30363D"/>
+<rect x="212" y="210" width="3" height="28" rx="1.5" fill="#FBBF24"/>
+<text x="230" y="220" class="mono" font-size="10.5" letter-spacing="1.5" fill="#8B949E">CURRENT STREAK</text>
+<g clip-path="url(#t4)"><text class="roll sans" style="animation-delay:0.93s" x="230" y="268" font-size="36" font-weight="800" fill="#FBBF24">5d</text></g>
+<text x="230" y="290" class="mono" font-size="11" fill="#6E7681">keep it going</text>
+</g>
+<g class="up" style="animation-delay:0.8s">
+<rect x="396" y="190" width="172" height="116" rx="14" fill="#161B22" stroke="#30363D"/>
+<rect x="396" y="210" width="3" height="28" rx="1.5" fill="#60A5FA"/>
+<text x="414" y="220" class="mono" font-size="10.5" letter-spacing="1.5" fill="#8B949E">LONGEST STREAK</text>
+<g clip-path="url(#t5)"><text class="roll sans" style="animation-delay:1.05s" x="414" y="268" font-size="36" font-weight="800" fill="#60A5FA">12d</text></g>
+<text x="414" y="290" class="mono" font-size="11" fill="#6E7681">personal best</text>
+</g>
+<text x="600" y="76" class="mono" font-size="10.5" letter-spacing="1.5" fill="#8B949E">TOP LANGUAGES</text>
+<rect x="600" y="92" width="372" height="12" rx="6" fill="#21262D"/>
+<g clip-path="url(#bar)"><rect x="600" y="92" width="172.13" height="12" fill="#f1e05a"/><rect x="772.13" y="92" width="104.08" height="12" fill="#3178c6"/><rect x="876.2" y="92" width="51.86" height="12" fill="#00B4AB"/><rect x="928.06" y="92" width="22.6" height="12" fill="#e34c26"/><rect x="950.66" y="92" width="21.34" height="12" fill="#663399"/></g>
+<g class="up" style="animation-delay:0.6s"><circle cx="606" cy="129.5" r="5" fill="#f1e05a"/><text x="620" y="134" class="sans" font-size="14" fill="#E6EDF3">JavaScript</text><text x="776" y="134" text-anchor="end" class="mono" font-size="12" fill="#8B949E">46.3%</text></g><g class="up" style="animation-delay:0.68s"><circle cx="798" cy="129.5" r="5" fill="#3178c6"/><text x="812" y="134" class="sans" font-size="14" fill="#E6EDF3">TypeScript</text><text x="968" y="134" text-anchor="end" class="mono" font-size="12" fill="#8B949E">28.0%</text></g><g class="up" style="animation-delay:0.76s"><circle cx="606" cy="155.5" r="5" fill="#00B4AB"/><text x="620" y="160" class="sans" font-size="14" fill="#E6EDF3">Dart</text><text x="776" y="160" text-anchor="end" class="mono" font-size="12" fill="#8B949E">13.9%</text></g><g class="up" style="animation-delay:0.84s"><circle cx="798" cy="155.5" r="5" fill="#e34c26"/><text x="812" y="160" class="sans" font-size="14" fill="#E6EDF3">HTML</text><text x="968" y="160" text-anchor="end" class="mono" font-size="12" fill="#8B949E">6.1%</text></g><g class="up" style="animation-delay:0.92s"><circle cx="606" cy="181.5" r="5" fill="#663399"/><text x="620" y="186" class="sans" font-size="14" fill="#E6EDF3">CSS</text><text x="776" y="186" text-anchor="end" class="mono" font-size="12" fill="#8B949E">5.7%</text></g>
+<text x="600" y="216" class="mono" font-size="10.5" letter-spacing="1.5" fill="#8B949E">LAST 26 WEEKS</text>
+<path d="M600 300H972" stroke="#30363D"/>
+<path class="area" d="M600 300 L614.88 300 L629.76 300 L644.64 300 L659.52 294.62 L674.4 300 L689.28 297.31 L704.16 259.62 L719.04 281.15 L733.92 281.15 L748.8 256.92 L763.68 230 L778.56 273.08 L793.44 267.69 L808.32 286.54 L823.2 265 L838.08 254.23 L852.96 238.08 L867.84 248.85 L882.72 267.69 L897.6 273.08 L912.48 267.69 L927.36 265 L942.24 270.38 L957.12 267.69 L972 259.62 L972 300 L600 300 Z" fill="url(#ar)"/>
+<path class="draw" d="M600 300 L614.88 300 L629.76 300 L644.64 300 L659.52 294.62 L674.4 300 L689.28 297.31 L704.16 259.62 L719.04 281.15 L733.92 281.15 L748.8 256.92 L763.68 230 L778.56 273.08 L793.44 267.69 L808.32 286.54 L823.2 265 L838.08 254.23 L852.96 238.08 L867.84 248.85 L882.72 267.69 L897.6 273.08 L912.48 267.69 L927.36 265 L942.24 270.38 L957.12 267.69 L972 259.62" pathLength="1" stroke="url(#sp)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="972" cy="259.62" r="4" fill="#F472B6"/>
+<circle cx="972" cy="259.62" r="4" stroke="#F472B6" stroke-width="1.5"><animate attributeName="r" values="4;10" dur="1.6s" repeatCount="indefinite"/><animate attributeName="opacity" values=".9;0" dur="1.6s" repeatCount="indefinite"/></circle>
+</svg>
